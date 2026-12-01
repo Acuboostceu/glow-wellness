@@ -28,7 +28,7 @@ export default function Home() {
   }
 
   const inputStyle = { background: '#5C4535', border: '1px solid #B09A86', borderRadius: '6px', padding: '10px 14px', color: '#FFF8EE', fontSize: '14px', width: '100%' }
-  const labelStyle = { color: '#E8B84B', fontSize: '12px', letterSpacing: '0.08em', textTransform: 'uppercase' as const }
+  const labelStyle = { color: '#F5CF6E', fontSize: '12px', letterSpacing: '0.08em', textTransform: 'uppercase' as const }
   const tagStyle = { display: 'inline-block', background: '#F5ECD8', color: '#8A5F12', fontSize: '12px', letterSpacing: '0.1em', textTransform: 'uppercase' as const, padding: '3px 12px', borderRadius: '20px', marginBottom: '16px' }
 
   return (
@@ -230,7 +230,7 @@ export default function Home() {
             <div>
               <span style={{ display: 'inline-block', background: '#5C4535', color: '#E8B84B', fontSize: '11px', letterSpacing: '0.1em', textTransform: 'uppercase' as const, padding: '3px 12px', borderRadius: '20px', marginBottom: '16px' }}>Get in touch</span>
               <h2 className="serif" style={{ color: '#FFF8EE', fontSize: '32px', fontWeight: 500, marginBottom: '16px', lineHeight: 1.2 }}>Send us a message</h2>
-              <p style={{ color: '#C4B0A0', fontSize: '14px', lineHeight: 1.8, marginBottom: '24px' }}>We&apos;ll get back to you as soon as possible.</p>
+              <p style={{ color: '#E6DACB', fontSize: '14px', lineHeight: 1.8, marginBottom: '24px' }}>We&apos;ll get back to you as soon as possible.</p>
               <div style={{ display: 'flex', flexDirection: 'column' as const, gap: '12px' }}>
                 <a href="tel:9497720033" style={{ color: '#E8B84B', fontSize: '13px', textDecoration: 'none' }}>Newport Beach · 949-772-0033</a>
                 <a href="tel:9495379265" style={{ color: '#E8B84B', fontSize: '13px', textDecoration: 'none' }}>Newport Beach · 949-537-9265</a>
@@ -269,7 +269,7 @@ export default function Home() {
                 style={{ background: '#E8B84B', color: '#2C1E12', border: 'none', padding: '12px 28px', borderRadius: '4px', fontSize: '13px', fontWeight: 500, letterSpacing: '0.06em', textTransform: 'uppercase' as const, cursor: 'pointer', alignSelf: 'flex-start' }}>
                 {status === 'sending' ? 'Sending…' : 'Send message'}
               </button>
-              <p style={{ color: '#C4B0A0', fontSize: '12px' }}><span aria-hidden="true">* </span>Required field</p>
+              <p style={{ color: '#D4C4B0', fontSize: '12px' }}><span aria-hidden="true">* </span>Required field</p>
               <div role="status" aria-live="polite">
                 {status === 'sent' && <p style={{ color: '#E8B84B', fontSize: '14px' }}>Message sent! We&apos;ll be in touch soon.</p>}
                 {status === 'error' && <p style={{ color: '#F09595', fontSize: '14px' }}>Something went wrong. Please call or text us at 949-772-0033.</p>}
