@@ -194,9 +194,9 @@ export default function Home() {
       <section id="locations" className="section-pad" style={{ background: 'linear-gradient(180deg, #E8DDD0 0%, #DDD0C0 100%)', paddingTop: '72px', paddingBottom: '72px' }}>
         <div style={{ maxWidth: '860px', margin: '0 auto', textAlign: 'center' }}>
           <span style={tagStyle}>Find us</span>
-          <div style={{ maxWidth: '420px', margin: '0 auto' }}>
+          <div className="grid-2" style={{ alignItems: 'stretch' }}>
             {[
-              { region: 'Orange County', name: 'Newport Beach', address: '2503 Eastbluff Dr. #206E\nNewport Beach, CA 92660', phones: [{ phone: '949-772-0033', tel: '9497720033' }, { phone: '949-537-9265', tel: '9495379265' }] },
+              { region: 'Orange County', name: 'Newport Beach', address: '2503 Eastbluff Dr. Suite 101\nNewport Beach, CA 92660', phones: [{ phone: '949-772-0033', tel: '9497720033' }, { phone: '949-537-9265', tel: '9495379265' }] },
             ].map(loc => (
               <div key={loc.name} style={{ background: 'rgba(255,255,255,0.75)', border: '0.5px solid #D8CEC0', borderRadius: '12px', padding: '28px', textAlign: 'left' }}>
                 <span style={{ display: 'inline-block', background: '#F5ECD8', color: '#8A5F12', fontSize: '11px', letterSpacing: '0.08em', textTransform: 'uppercase', padding: '3px 8px', borderRadius: '20px', marginBottom: '12px' }}>{loc.region}</span>
@@ -207,9 +207,17 @@ export default function Home() {
                     <a key={ph.tel} href={`tel:${ph.tel}`} style={{ color: '#4A3728', fontSize: '15px', fontWeight: 500, textDecoration: 'none' }}>{ph.phone}</a>
                   ))}
                   <a href="sms:+19497720033" style={{ color: '#8A5F12', fontSize: '13px', textDecoration: 'none', marginTop: '4px' }}>Text 949-772-0033</a>
+                  <a href="https://www.google.com/maps/dir/?api=1&destination=2503+Eastbluff+Dr+Suite+101,+Newport+Beach,+CA+92660" target="_blank" rel="noopener noreferrer" style={{ color: '#8A5F12', fontSize: '13px', textDecoration: 'underline', marginTop: '8px' }}>Get directions<span className="sr-only"> (opens in a new tab)</span></a>
                 </div>
               </div>
             ))}
+            <div style={{ borderRadius: '12px', overflow: 'hidden', border: '0.5px solid #D8CEC0', minHeight: '300px', background: '#EDE3D8' }}>
+              <iframe
+                title="Map showing Glow Wellness at 2503 Eastbluff Dr. Suite 101, Newport Beach, CA"
+                src="https://maps.google.com/maps?q=2503+Eastbluff+Dr+Suite+101,+Newport+Beach,+CA+92660&z=16&output=embed"
+                width="100%" height="100%" loading="lazy" referrerPolicy="no-referrer-when-downgrade"
+                style={{ border: 0, display: 'block', minHeight: '300px' }} />
+            </div>
           </div>
         </div>
       </section>
