@@ -16,7 +16,7 @@ export async function POST(req: NextRequest) {
 
   await transporter.sendMail({
     from: `"Glow Wellness Website" <${process.env.GMAIL_USER}>`,
-    to: 'glowpw@gmail.com',
+    to: 'office@glowpw.com',
     replyTo: email,
     subject: `New message from ${name}`,
     html: `
