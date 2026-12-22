@@ -88,8 +88,6 @@ export default function Home() {
         <a className="nav-contact" href="#contact" style={{ color: '#E8B84B', fontSize: '11px', letterSpacing: '0.08em', textTransform: 'uppercase', textDecoration: 'none', border: '0.5px solid #E8B84B', padding: '6px 14px', borderRadius: '20px' }}>Contact</a>
       </nav>
 
-      <div aria-hidden="true" style={{ height: '28px', background: 'linear-gradient(180deg, #4A3728 0%, #F0E6D8 100%)' }} />
-
       <main id="main">
       {/* HERO */}
       <section className="hero-pad" style={{ background: 'linear-gradient(180deg, #FBF7F2 0%, #F0E6D8 100%)', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', gap: '20px' }}>
