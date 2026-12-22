@@ -88,11 +88,13 @@ export default function Home() {
         <a className="nav-contact" href="#contact" style={{ color: '#E8B84B', fontSize: '11px', letterSpacing: '0.08em', textTransform: 'uppercase', textDecoration: 'none', border: '0.5px solid #E8B84B', padding: '6px 14px', borderRadius: '20px' }}>Contact</a>
       </nav>
 
+      <div aria-hidden="true" style={{ height: '28px', background: 'linear-gradient(180deg, #4A3728 0%, #F0E6D8 100%)' }} />
+
       <main id="main">
       {/* HERO */}
       <section className="hero-pad" style={{ background: 'linear-gradient(180deg, #FBF7F2 0%, #F0E6D8 100%)', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', gap: '20px' }}>
         <span style={{ color: '#8A5F12', fontSize: '11px', letterSpacing: '0.15em', textTransform: 'uppercase' }}>Acupuncture & Eastern Medicine</span>
-        <h1 className="serif hero-h1" style={{ color: '#2C1E12', fontSize: '52px', fontWeight: 500, letterSpacing: '0.01em', lineHeight: 1.1 }}>Glow Wellness</h1>
+        <h1 className="serif hero-h1" style={{ color: '#2C1E12', fontSize: '52px', fontWeight: 700, letterSpacing: '0.01em', lineHeight: 1.1 }}>Glow Wellness</h1>
         <p className="hero-sub" style={{ color: '#5E4E3E', fontSize: '15px', lineHeight: 1.8, maxWidth: '420px' }}>
           Restoring balance through time-honored Eastern medicine. Serving Orange County.
         </p>
