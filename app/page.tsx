@@ -153,7 +153,7 @@ export default function Home() {
       </div>
 
       {/* MODALITIES */}
-      <section id="modalities" className="section-pad" style={{ background: 'linear-gradient(180deg, #FBF7F2 0%, #F0E6D8 100%)', paddingTop: '48px', paddingBottom: '72px' }}>
+      <section id="modalities" className="section-pad" style={{ background: 'linear-gradient(180deg, #FBF7F2 0%, #F0E6D8 100%)', paddingTop: '48px', paddingBottom: '24px' }}>
         <div style={{ maxWidth: '900px', margin: '0 auto', textAlign: 'center' }}>
           <span style={tagStyle}>What we offer</span>
           <h2 className="serif" style={{ color: '#2C1E12', fontSize: '32px', fontWeight: 500, marginBottom: '32px' }}>Our modalities</h2>
@@ -189,7 +189,7 @@ export default function Home() {
       </div>
 
       {/* INSURANCE */}
-      <section id="insurance" className="section-pad" style={{ background: 'linear-gradient(180deg, #F0E6D8 0%, #E8DDD0 100%)', paddingTop: '56px', paddingBottom: '56px' }}>
+      <section id="insurance" className="section-pad" style={{ background: 'linear-gradient(180deg, #F0E6D8 0%, #E8DDD0 100%)', paddingTop: '24px', paddingBottom: '24px' }}>
         <div style={{ maxWidth: '700px', margin: '0 auto', textAlign: 'center' }}>
           <span style={tagStyle}>Coverage</span>
           <h2 className="serif" style={{ color: '#2C1E12', fontSize: '28px', fontWeight: 500, marginBottom: '20px' }}>Insurance</h2>
@@ -220,7 +220,7 @@ export default function Home() {
       </div>
 
       {/* LOCATIONS */}
-      <section id="locations" className="section-pad" style={{ background: 'linear-gradient(180deg, #E8DDD0 0%, #DDD0C0 100%)', paddingTop: '72px', paddingBottom: '72px' }}>
+      <section id="locations" className="section-pad" style={{ background: 'linear-gradient(180deg, #E8DDD0 0%, #DDD0C0 100%)', paddingTop: '24px', paddingBottom: '72px' }}>
         <div style={{ maxWidth: '860px', margin: '0 auto', textAlign: 'center' }}>
           <span style={tagStyle}>Find us</span>
           <div className="grid-2" style={{ alignItems: 'stretch' }}>
