@@ -183,8 +183,39 @@ export default function Home() {
         </div>
       </section>
 
-      {/* WAVE modalities→locations */}
+      {/* WAVE modalities→insurance */}
       <div style={{ background: '#F0E6D8' }}>
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 1440 56" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style={{ display: 'block', width: '100%', height: '56px' }}>
+          <path d="M0,40 C360,0 720,56 1080,28 C1260,14 1380,8 1440,0 L1440,56 L0,56 Z" fill="#F0E6D8" />
+        </svg>
+      </div>
+
+      {/* INSURANCE */}
+      <section id="insurance" className="section-pad" style={{ background: 'linear-gradient(180deg, #F0E6D8 0%, #ECDFC7 100%)', paddingTop: '56px', paddingBottom: '56px' }}>
+        <div style={{ maxWidth: '700px', margin: '0 auto', textAlign: 'center' }}>
+          <span style={tagStyle}>Coverage</span>
+          <h2 className="serif" style={{ color: '#2C1E12', fontSize: '28px', fontWeight: 500, marginBottom: '20px' }}>Insurance</h2>
+          <div style={{ background: 'rgba(255,255,255,0.85)', border: '0.5px solid #E0D4C4', borderRadius: '12px', padding: '28px', textAlign: 'left' }}>
+            <p style={{ color: '#2C1E12', fontSize: '14px', fontWeight: 500, marginBottom: '10px' }}>We are in-network with:</p>
+            <ul style={{ margin: '0 0 20px', paddingLeft: '20px', color: '#5E4E3E', fontSize: '13px', lineHeight: 1.8, listStyle: 'disc' }}>
+              <li>American Specialty Health (ASH)</li>
+              <li>Anthem Blue Cross PPO</li>
+              <li>MedRisk (workers&apos; compensation)</li>
+            </ul>
+            <p style={{ color: '#5E4E3E', fontSize: '13px', lineHeight: 1.7, marginBottom: '16px' }}>
+              Not sure if your plan covers acupuncture? Send us a photo of your insurance card and your date of birth, and we&apos;ll check your coverage before your first visit.
+            </p>
+            <p style={{ fontSize: '13px' }}>
+              <a href="tel:9497720033" style={{ color: '#4A3728', fontWeight: 500, textDecoration: 'none' }}>Call/Text 949-772-0033</a>
+              <span aria-hidden="true" style={{ color: '#8A7050' }}> · </span>
+              <a href="mailto:office@glowpw.com" style={{ color: '#4A3728', fontWeight: 500, textDecoration: 'underline' }}>office@glowpw.com</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* WAVE insurance→locations */}
+      <div style={{ background: '#ECDFC7' }}>
         <svg aria-hidden="true" focusable="false" viewBox="0 0 1440 56" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style={{ display: 'block', width: '100%', height: '56px' }}>
           <path d="M0,20 C200,56 500,0 800,36 C1000,56 1200,10 1440,28 L1440,56 L0,56 Z" fill="#E8DDD0" />
         </svg>
@@ -284,6 +315,51 @@ export default function Home() {
               </div>
             </form>
           </div>
+        </div>
+      </section>
+
+      {/* WORKERS' COMP & PERSONAL INJURY (professional referrals) */}
+      <section id="work-injury" className="section-pad" style={{ background: 'linear-gradient(180deg, #3A2A1E 0%, #2C1E12 100%)', paddingTop: '48px', paddingBottom: '48px', borderTop: '0.5px solid #5C4535' }}>
+        <div style={{ maxWidth: '900px', margin: '0 auto', textAlign: 'center' }}>
+          <span style={{ display: 'inline-block', background: '#5C4535', color: '#E8B84B', fontSize: '11px', letterSpacing: '0.1em', textTransform: 'uppercase' as const, padding: '3px 12px', borderRadius: '20px', marginBottom: '16px' }}>For attorneys &amp; referring offices</span>
+          <h2 className="serif" style={{ color: '#FFF8EE', fontSize: '24px', fontWeight: 500, marginBottom: '14px' }}>Workers&apos; Compensation &amp; Personal Injury</h2>
+          <p style={{ color: '#D4C4B0', fontSize: '13px', lineHeight: 1.8, maxWidth: '600px', margin: '0 auto 28px' }}>
+            We work with injured patients, attorneys, and case managers to provide timely, well-documented acupuncture care for work and auto injuries.
+          </p>
+          <div className="grid-3">
+            <div style={{ background: 'rgba(255,255,255,0.04)', border: '0.5px solid #5C4535', borderRadius: '12px', padding: '22px', textAlign: 'left' }}>
+              <h3 style={{ color: '#F5CF6E', fontSize: '13px', fontWeight: 500, marginBottom: '10px' }}>Workers&apos; Compensation</h3>
+              <ul style={{ margin: 0, paddingLeft: '18px', color: '#D4C4B0', fontSize: '12px', lineHeight: 1.7, listStyle: 'disc' }}>
+                <li>In-network with MedRisk</li>
+                <li>Care for work-related back, neck, shoulder, and repetitive strain injuries</li>
+                <li>Visit notes and progress reports to support authorization</li>
+              </ul>
+            </div>
+            <div style={{ background: 'rgba(255,255,255,0.04)', border: '0.5px solid #5C4535', borderRadius: '12px', padding: '22px', textAlign: 'left' }}>
+              <h3 style={{ color: '#F5CF6E', fontSize: '13px', fontWeight: 500, marginBottom: '10px' }}>Personal Injury</h3>
+              <p style={{ color: '#D4C4B0', fontSize: '12px', lineHeight: 1.6, marginBottom: '10px' }}>Care for auto accident injuries, including whiplash, neck and back pain, and soft-tissue injuries.</p>
+              <ul style={{ margin: 0, paddingLeft: '18px', color: '#D4C4B0', fontSize: '12px', lineHeight: 1.7, listStyle: 'disc' }}>
+                <li>Lien / LOP cases accepted</li>
+                <li>Treatment records available on request</li>
+              </ul>
+            </div>
+            <div style={{ background: 'rgba(255,255,255,0.04)', border: '0.5px solid #5C4535', borderRadius: '12px', padding: '22px', textAlign: 'left' }}>
+              <h3 style={{ color: '#F5CF6E', fontSize: '13px', fontWeight: 500, marginBottom: '10px' }}>For Referring Offices</h3>
+              <ul style={{ margin: 0, paddingLeft: '18px', color: '#D4C4B0', fontSize: '12px', lineHeight: 1.7, listStyle: 'disc' }}>
+                <li>Two licensed acupuncturists, each with 10+ years of experience</li>
+                <li>New patients usually seen within the same week</li>
+                <li>Evening appointments by request</li>
+              </ul>
+            </div>
+          </div>
+          <p style={{ color: '#D4C4B0', fontSize: '12px', marginTop: '24px' }}>
+            <span style={{ color: '#FFF8EE', fontWeight: 500 }}>To refer a patient: </span>
+            <a href="tel:9497720033" style={{ color: '#E8B84B', fontWeight: 500, textDecoration: 'none' }}>Call 949-772-0033</a>
+            <span aria-hidden="true" style={{ color: '#7A6A58' }}> · </span>
+            <span>Fax 833-510-0433</span>
+            <span aria-hidden="true" style={{ color: '#7A6A58' }}> · </span>
+            <a href="mailto:office@glowpw.com" style={{ color: '#E8B84B', fontWeight: 500, textDecoration: 'underline' }}>office@glowpw.com</a>
+          </p>
         </div>
       </section>
 
