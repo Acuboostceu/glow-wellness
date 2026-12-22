@@ -90,25 +90,21 @@ export default function Home() {
 
       <main id="main">
       {/* HERO */}
-      <section className="hero-pad" style={{ background: 'linear-gradient(180deg, #4A3728 0%, #5C4535 70%, #7A6050 100%)', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', gap: '20px' }}>
-        <span style={{ color: '#E8B84B', fontSize: '11px', letterSpacing: '0.15em', textTransform: 'uppercase' }}>Acupuncture & Eastern Medicine</span>
-        <h1 className="serif hero-h1" style={{ color: '#FFF8EE', fontSize: '52px', fontWeight: 500, letterSpacing: '0.01em', lineHeight: 1.1 }}>Glow Wellness</h1>
-        <p className="hero-sub" style={{ color: '#D4C4B0', fontSize: '15px', lineHeight: 1.8, maxWidth: '420px' }}>
+      <section className="hero-pad" style={{ background: 'linear-gradient(180deg, #FBF7F2 0%, #F0E6D8 100%)', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', gap: '20px' }}>
+        <span style={{ color: '#8A5F12', fontSize: '11px', letterSpacing: '0.15em', textTransform: 'uppercase' }}>Acupuncture & Eastern Medicine</span>
+        <h1 className="serif hero-h1" style={{ color: '#2C1E12', fontSize: '52px', fontWeight: 500, letterSpacing: '0.01em', lineHeight: 1.1 }}>Glow Wellness</h1>
+        <p className="hero-sub" style={{ color: '#5E4E3E', fontSize: '15px', lineHeight: 1.8, maxWidth: '420px' }}>
           Restoring balance through time-honored Eastern medicine. Serving Orange County.
         </p>
-        <div style={{ marginTop: '4px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '6px' }}>
-          <span style={{ color: '#E8B84B', fontSize: '12px', letterSpacing: '0.04em' }}>Call or text to schedule</span>
-          <div className="hero-phones">
-            <a href="tel:9497720033" style={{ color: '#FFF8EE', fontWeight: 500, fontSize: '14px', textDecoration: 'none' }}>949-772-0033</a>
-            <span aria-hidden="true" style={{ color: '#7A6A58' }}>·</span>
-            <a href="tel:9495379265" style={{ color: '#FFF8EE', fontWeight: 500, fontSize: '14px', textDecoration: 'none' }}>949-537-9265</a>
-          </div>
-          <a href="sms:+19497720033" style={{ marginTop: '8px', display: 'inline-block', background: '#4A3728', border: '1px solid #E8B84B', color: '#E8B84B', fontSize: '13px', fontWeight: 500, letterSpacing: '0.04em', padding: '8px 20px', borderRadius: '24px', textDecoration: 'none' }}>Text us · 949-772-0033</a>
+        <div style={{ marginTop: '4px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '10px' }}>
+          <span style={{ color: '#8A5F12', fontSize: '12px', letterSpacing: '0.04em' }}>Call or text to schedule</span>
+          <a href="tel:9497720033" style={{ color: '#2C1E12', fontWeight: 500, fontSize: '16px', textDecoration: 'none' }}>949-772-0033</a>
+          <a href="sms:+19497720033" style={{ marginTop: '4px', display: 'inline-block', background: '#4A3728', border: '1px solid #4A3728', color: '#E8B84B', fontSize: '13px', fontWeight: 500, letterSpacing: '0.04em', padding: '8px 20px', borderRadius: '24px', textDecoration: 'none' }}>Text us</a>
         </div>
       </section>
 
       {/* WAVE hero→about */}
-      <div style={{ background: '#7A6050', marginBottom: '-1px' }}>
+      <div style={{ background: '#F0E6D8', marginBottom: '-1px' }}>
         <svg aria-hidden="true" focusable="false" viewBox="0 0 1440 56" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style={{ display: 'block', width: '100%', height: '56px' }}>
           <path d="M0,20 C200,56 500,0 800,36 C1000,56 1200,10 1440,28 L1440,56 L0,56 Z" fill="#EDE3D8" />
         </svg>
@@ -191,7 +187,7 @@ export default function Home() {
       </div>
 
       {/* INSURANCE */}
-      <section id="insurance" className="section-pad" style={{ background: 'linear-gradient(180deg, #F0E6D8 0%, #ECDFC7 100%)', paddingTop: '56px', paddingBottom: '56px' }}>
+      <section id="insurance" className="section-pad" style={{ background: 'linear-gradient(180deg, #F0E6D8 0%, #E8DDD0 100%)', paddingTop: '56px', paddingBottom: '56px' }}>
         <div style={{ maxWidth: '700px', margin: '0 auto', textAlign: 'center' }}>
           <span style={tagStyle}>Coverage</span>
           <h2 className="serif" style={{ color: '#2C1E12', fontSize: '28px', fontWeight: 500, marginBottom: '20px' }}>Insurance</h2>
@@ -215,7 +211,7 @@ export default function Home() {
       </section>
 
       {/* WAVE insurance→locations */}
-      <div style={{ background: '#ECDFC7' }}>
+      <div style={{ background: '#E8DDD0' }}>
         <svg aria-hidden="true" focusable="false" viewBox="0 0 1440 56" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style={{ display: 'block', width: '100%', height: '56px' }}>
           <path d="M0,20 C200,56 500,0 800,36 C1000,56 1200,10 1440,28 L1440,56 L0,56 Z" fill="#E8DDD0" />
         </svg>

@@ -21,10 +21,14 @@ Owner: Jiyeon Lee, L.Ac. Explain plans in Korean; keep all site copy in English.
 - One location only: 2503 Eastbluff Dr. Suite 101, Newport Beach, CA 92660 (moved from #206E in Dec 2026).
 - Hacienda Heights office is closed — do not mention it anywhere.
 - Phones: 949-772-0033 (primary, shown first; also the only SMS/"Text us" number) and 949-537-9265 (old number, shown second).
-  The 949-537-9265 number is planned to be removed around February 2027 — it appears in the hero, the Find us card and the Contact section.
+  The 949-537-9265 number is planned to be removed around February 2027 — it appears in the Find us card and the Contact section (removed from the hero in Dec 2026 to simplify the hero's single CTA).
 - Modalities: Acupuncture, Electroacupuncture, Moxibustion, Cupping, Cosmetic Acupuncture, Herbal Medicine (6 cards, 3×2 grid on desktop).
   Do not add microneedling unless the owner asks for it explicitly.
 - Find us: info card (left) + Google Maps embed (right); stacks on mobile.
+- Insurance section (below Modalities): in-network with ASH, Anthem Blue Cross PPO, MedRisk. Shows office@glowpw.com.
+- Workers' Comp / Personal Injury section (below Contact, dark "for professionals" styling): referral info for attorneys/case managers.
+  Shows office@glowpw.com and fax 833-510-0433.
+- Office email: office@glowpw.com (Google Workspace, replaces the old glowpw@gmail.com for the contact form's "to" address and SMTP auth).
 
 ## Copy rules
 - No outcome or efficacy promises (no "cures", "removes wrinkles", "anti-aging" claims). Use "support", "help", "may".
